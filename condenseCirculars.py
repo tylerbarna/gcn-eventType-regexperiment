@@ -18,7 +18,7 @@ def condense_circulars(circulars_folder, output_file, keys_to_include=None):
         
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description='Condense circulars into one JSON file.')
-    parser.add_argument('--folder', '-f', type=str, default='./archive.json', help='Path to the folder containing circular JSON files.')
+    parser.add_argument('--folder', '-f', type=str, default='./archive', help='Path to the folder containing circular JSON files.')
     parser.add_argument('--output_file', '-o', type=str, default='circulars.json', help='Name of the output JSON file (default: circulars.json).')
     parser.add_argument('--keys', '-k', nargs='+', help='List of keys to include in the output (default: include all keys).')
     
